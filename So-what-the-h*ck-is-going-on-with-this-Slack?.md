@@ -6,6 +6,7 @@ The horace phair slack was originally started in 2015 with the idea that we'd us
 
 * Channels are free, make a lot of them
 * Don't bother people, take it to a new channel
+* Take it easy with the animated emoji
 * 
 
 # Channel notes
