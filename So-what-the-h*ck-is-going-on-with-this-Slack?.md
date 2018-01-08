@@ -11,26 +11,15 @@ The horace phair slack was originally started in 2015 with the idea that we'd us
 
 # Channel notes
 
-## #specific
+## The random stuff channel bestiary:
+* #specific: For random things
+* #vague: For other random things (lower traffic)
+* #wtf: For random hate-reading things
+* #weird-shit: For random things (higher traffic)
 
-For random things
-
-## #vague
-
-For other random things (lower traffic)
-
-## #wtf
-
-For random hateful things
-
-## #weird-shit
-
-For random things (higher traffic)
-
-# User notes
 ## What's with all the oh-noes channels?
 
 In January 2016 the US Presidential election season was ramping up and we wanted to corral that discussion.  Qous made #oh-noes-freedom for US politics, and #oh-noes-socialism for Canadian politics.  Since then it's become a self-perpetuating naming convention. It's a thing because it's a thing.
 
-
+# User notes
 # What the heck does 🌮 mean? (Emoji explanations)
