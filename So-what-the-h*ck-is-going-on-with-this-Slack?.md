@@ -21,6 +21,14 @@ The horace phair slack was originally started in 2015 with the idea that we'd us
 
 In January 2016 the US Presidential election season was ramping up and we wanted to corral that discussion.  Qous made #oh-noes-freedom for US politics, and #oh-noes-socialism for Canadian politics.  Since then it's become a self-perpetuating naming convention. It's a thing because it's a thing.
 
+## All the technology-adjacent channels
+
+* #tech is mostly programmer talk
+* #oh-noes-bitcoin is about cryptocurrencies specifically 
+* #oh-noes-internet is for social media
+* #lolapplesuxlol is a joke name for a channel which should be about talking (not shitposting) about Apple, which inordinately annoys people for some reason
+* #nerds is, like, comic books and shit. Not actually tech at all. 
+
 # User notes
 # What the heck does 🌮 mean? (Emoji explanations)
 
