@@ -28,5 +28,9 @@ For random hateful things
 For random things (higher traffic)
 
 # User notes
+## What's with all the oh-noes channels?
+
+In January 2016 the US Presidential election season was ramping up and we wanted to corral that discussion.  Qous made #oh-noes-freedom for US politics, and #oh-noes-socialism for Canadian politics.  Since then it's become a self-perpetuating naming convention. It's a thing because it's a thing.
+
 
 # What the heck does 🌮 mean? (Emoji explanations)
