@@ -23,3 +23,5 @@ In January 2016 the US Presidential election season was ramping up and we wanted
 
 # User notes
 # What the heck does 🌮 mean? (Emoji explanations)
+
+🍕: Ryan likes this
