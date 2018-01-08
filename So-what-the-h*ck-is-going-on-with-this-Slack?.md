@@ -10,117 +10,63 @@ The horace phair slack was originally started in 2015 with the idea that we'd us
 
 # Channel notes
 
-## #general
-
-## #specific
-
-## #vague
-
-## #littles
-
-## #mixtapes
-
-## #games
-
-## #coffee
-
-## #voluntary-exercise
-
-## #peptalk
-
-## #scimedencecal
-
-## #tech
-
-## #outdoor-adventures
-
-## #baking
-
-## #ftw
-
-## #insomnia
-
-## #etymancy
-
-## #crafty
-
-## #jobsearch
-
-## #garden
-
-## #nerds
-
-## #oh-noes-freedom
-
-## #oh-noes-socialism
-
-## #doggzone
-
-## #oh-noes-climatechange
-
-## #he-him-their
-
-## #oh-noes-drugz
-
-## #snazzy
-
-## #non-gestating-parent
-
-## #oh-noes-geopolitics
-
-## #neurodifficult
-
-## #horacephair
-
-## #hoams
-
-## #haberdasher
-
-## #oh-noes-disaster-prep
-
-## #problemtown
-
-## #money
-
-## #solutiontown
-
-## #livejournal
-
 ## #_ebooks
-
-## #oh-noes-resistance
-
-## #mbmbambinos
-
-## #one-esk
-
-## #memetic-hazards
-
-## #census
-
-## #grandmaproblems
-
-## #emoji-request-party
-
-## #oh-noes-hamilton
-
 ## #arson
-
-## #nsfw
-
-🍆 & 🍑 
-
 ## #autotown
-
-## #luna-umbra
-
-## #podcasts
-
+## #baking
+## #census
+## #coffee
+## #crafty
+## #doggzone
+## #emoji-request-party
+## #etymancy
+## #ftw
+## #games
+## #garden
+## #general
+## #goalsquad
+## #grandmaproblems
+## #haberdasher
+## #he-him-their
+## #hoams
+## #horacephair
+## #insomnia
+## #jobsearch
+## #last-jedi-spoilers
+## #littles
+## #livejournal
 ## #lolapplesuxlol
-
+## #luna-umbra
+## #mbmbambinos
+## #memetic-hazards
+## #mixtapes
+## #money
+## #nerds
+## #neurodifficult
+## #non-gestating-parent
+## #nsfw
 ## #oh-noes-all-men
-
-
+## #oh-noes-bitcoins
+## #oh-noes-climatechange
+## #oh-noes-disaster-prep
+## #oh-noes-drugz
+## #oh-noes-freedom
+## #oh-noes-geopolitics
+## #oh-noes-hamilton
+## #oh-noes-resistance
+## #oh-noes-socialism
+## #one-esk
+## #outdoor-adventures
+## #peptalk
+## #podcasts
+## #problemtown
+## #scimedencecal
+## #snazzy
+## #solutiontown
+## #specific
+## #tech
+## #vague
+## #voluntary-exercise
 
 # User notes
 
