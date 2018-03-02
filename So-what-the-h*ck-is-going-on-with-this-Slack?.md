@@ -26,6 +26,7 @@ In January 2016 the US Presidential election season was ramping up and we wanted
 * #tech is mostly programmer talk
 * #oh-noes-bitcoin is about cryptocurrencies specifically 
 * #oh-noes-internet is for social media
+* #oh-noes-basilisk for artificial intelligence discussion/anxiety/denial 
 * #lolapplesuxlol is a joke name for a channel which should be about talking (not shitposting) about Apple, which inordinately annoys people for some reason
 * #nerds is, like, comic books and shit. Not actually tech at all. 
 
