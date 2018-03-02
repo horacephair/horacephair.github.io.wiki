@@ -34,3 +34,4 @@ In January 2016 the US Presidential election season was ramping up and we wanted
 # What the heck does 🌮 mean? (Emoji explanations)
 
 🍕: Ryan likes this
+![:it-me:](https://emoji.slack-edge.com/T0BBNKAH4/it-me/4e9c5a94fdec3efe.png): use this one to signify that it you.
